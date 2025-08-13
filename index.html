@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Neon Arena — Top‑Down Shooter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hud">
+    <div class="hud-left">
+      <div class="pill">❤️ <span id="healthText">100</span></div>
+      <div class="pill">🛡️ <span id="armorText">0</span></div>
+      <div class="pill">🔫 Ammo: <span id="ammoText">∞</span></div>
+      <div class="pill">💥 Score: <span id="scoreText">0</span></div>
+    </div>
+    <div class="hud-right">
+      <div class="pill">Wave <span id="waveText">1</span>/<span id="waveMaxText">5</span></div>
+      <div class="pill"><button id="pauseBtn" class="btn">Pause (P)</button></div>
+      <div class="pill"><button id="restartBtn" class="btn">Restart (R)</button></div>
+    </div>
+  </div>
+
+  <canvas id="game" width="960" height="540"></canvas>
+
+  <div id="overlay" class="hidden">
+    <div id="overlayCard">
+      <h1 id="overlayTitle">Paused</h1>
+      <p id="overlaySubtitle"></p>
+      <div class="overlay-actions">
+        <button id="resumeBtn" class="btn lg">Resume</button>
+        <button id="overlayRestartBtn" class="btn lg">Restart</button>
+      </div>
+      <div class="help">
+        <h3>Controls</h3>
+        <ul>
+          <li>Move: WASD / Arrow Keys</li>
+          <li>Aim: Mouse / Right Stick</li>
+          <li>Fire: Left Click / Space / Fire Button</li>
+          <li>Dash: Shift</li>
+          <li>Pause: P</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Controls -->
+  <div id="mobileControls">
+    <div id="joystick">
+      <div id="stick"></div>
+    </div>
+    <button id="fireBtn" class="btn fire">FIRE</button>
+    <button id="dashBtn" class="btn dash">DASH</button>
+  </div>
+
+  <!-- Crosshair -->
+  <div id="crosshair"></div>
+
+  <script src="game.js"></script>
+</body>
+</html>
